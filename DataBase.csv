@@ -1,0 +1,9 @@
+﻿gen,mutacion,cromosoma,posicion,ref,alt,Tipo_Insecticida
+Vgsc,L995F,2L,2422652,A,T,Piretroide/ DDT
+Vgsc,L995S,2L,2422651,T,C,Piretroide/ DDT
+Ace1,G119S,2R,3492074,G,A,Organofosforados/Carbamatos
+Vgsc,N1570Y,2L,2429745,A,T,Piretroide/ DDT
+Vgsc,V402L_G>T,2L,2391228,G,T,Piretroide/ DDT
+Vgsc,V402L_G>C,2L,2391228,G,C,Piretroide/ DDT
+Vgsc,I1527T,2L,2429617,T,C,Piretroide/ DDT
+Rdl,A296G,2L,25429236,C,G,Organoclorados

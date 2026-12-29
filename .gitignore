@@ -1,0 +1,16 @@
+# Archivos genómicos pesados / datos grandes
+*.gds
+*.vcf
+*.vcf.gz
+
+# Sesiones y basura de R
+.RData
+.Rhistory
+.Rproj.user/
+
+# Metadatos locales de despliegue (opcional; si prefieres mantener el vínculo a shinyapps.io, comenta la línea)
+rsconnect/
+
+# Archivos del sistema
+Thumbs.db
+.DS_Store
