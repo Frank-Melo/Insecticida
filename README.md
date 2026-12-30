@@ -88,8 +88,8 @@ Insecticida/
 
 ## Version web
 Existe una version en <https://resistencia-insecticida.share.connect.posit.cloud>  
-**Nota**: Dadas la limitaciones del alojamiento gratuito de Posit Cloud, la carga de archivos GDS de gran tamaño puede tomar valrios minutos. Se debe esperar hasta que finalice la barra de progreso antes de pulsar «Analizar»  
-Se recomienda ejecutar en local
+**Nota**: Dadas la limitaciones del alojamiento gratuito de Posit Cloud, la carga de archivos GDS de gran tamaño puede tomar varios minutos. Se debe esperar hasta que finalice la barra de progreso antes de pulsar «Analizar»  
+Por este motivo se  recomienda ejecutar en local
 
 ## Notas y limitaciones
 
