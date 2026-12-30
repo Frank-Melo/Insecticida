@@ -100,7 +100,7 @@ Por este motivo se  recomienda ejecutar en local
 
 ## Autor
 
-Frank Melo — [GitHub](https://github.com/Frank-Melo)
+Frank Melo
 
 
 
