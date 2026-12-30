@@ -2,7 +2,7 @@
 
 
 
-Aplicación web en **R Shiny** para detectar, a partir de un archivo de variantes genomicas en formato **GDS** (SeqArray), la presencia o ausencia de SNP asociados a resistencia a insecticidas en *Anopheles* .
+Aplicación web en **R Shiny** para detectar a partir de un archivo de variantes genomicas en formato **GDS** (SeqArray), la presencia o ausencia de SNP asociados a resistencia a insecticidas en *Anopheles* .
 
 Existe una version en <https://resistencia-insecticida.share.connect.posit.cloud>  
 **Nota**: Dadas la limitaciones del alojamiento gratuito de Posit Cloud, la carga de archivos GDS de gran tamaño puede tomar valrios minutos. Se debe esperar hasta que finalice la barra de progreso antes de pulsar «Analizar»  
